@@ -1,0 +1,11 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>地図の出典とデータ | RunAtlas</title><link rel="stylesheet" href="style.css"></head><body>
+<header><a class="brand" href="index.html"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#f86627"/><path d="M9 28L17 12Q20 7 23 12L31 28L20 21Z" stroke="white" stroke-linejoin="round" stroke-width="3" fill="none"/></svg>RunAtlas</a><a href="contact.html">お問い合わせ</a></header>
+<main><div class="intro"><small>RUNATLAS　/　1.0.0</small><h1>地図の出典とデータ</h1>
+<p>オフライン用の地図データは、アプリ本体とは別に<a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License 1.0（ODbL）</a>に従って利用・加工・再配布できます。アプリの利用規約でこの権利を制限しません。出典表示や派生データベースの継承条件をご確認ください。</p>
+<a class="action" href="hibiya.json" download>日比谷公園の地図データを無料で保存（JSON）</a></div>
+<section><h2>背景地図と徒歩経路</h2><p><a href="https://openfreemap.org/">OpenFreeMap</a> · <a href="https://openmaptiles.org/">© OpenMapTiles.org</a> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>。道路・歩道・水域・緑地を抜き出して加工しています。日比谷公園の歩行用道路はOpenStreetMapを加工したものです。</p>
+<p>利用者が準備する道路網は<a href="https://docs.overturemaps.org/attribution/#transportation">Overture Maps Foundation（Transportation）</a> · Data from TomTom · © OpenStreetMap contributors。歩行制限や方向を判定し、道路を接続しています。<a href="https://www.openstreetmap.org/fixthemap">OpenStreetMapの修正方法</a></p>
+<p>旧検証版の「OSM+GSI」のみ、OpenStreetMap（<a href="https://download.geofabrik.de/">Geofabrik</a>）と<a href="https://maps.gsi.go.jp/development/ichiran.html">国土地理院の道路データ</a>を加工しています。通常のオンライン地図はAppleの提供です。標高などの出典は<a href="terms.html">利用規約</a>をご覧ください。</p></section>
+<section><h2>自分で保存した地図</h2><p>iPhoneで端末内検索により準備したコースを開き、「地図データの利用（ODbL）」から「地図データを書き出す」を選ぶと、加工済みデータを追加料金なしで保存できます。個人の経由点や走行記録は含みませんが、地図の範囲から地域が分かります。</p>
+<p>JSONのfeaturesは地物の一覧です。pointsは緯度と経度（度）、walkableは徒歩検索対象、nodeIDsは接続点、directionは0が双方向、1が順方向、−1が逆方向です。blockedNodesは通行対象外の点です。データに通行の保証はありません。</p></section>
+</main><footer><nav><a href="maps.html">地図の出典・データ</a><a href="index.html">使い方</a><a href="privacy.html">プライバシー</a><a href="terms.html">利用規約</a><a href="contact.html">お問い合わせ</a></nav><small>RunAtlas　·　Masatoshi Kojima</small></footer></body></html>
