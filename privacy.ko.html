@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>개인정보 처리방침 | RunAtlas</title>
+<link rel="alternate" hreflang="ja" href="privacy.html">
+<link rel="alternate" hreflang="en" href="privacy.en.html">
+<link rel="alternate" hreflang="ko" href="privacy.ko.html">
+<link rel="stylesheet" href="style.css">
+<script src="languages.js"></script>
+</head><body>
+<header><a class="brand" href="index.ko.html"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><rect width="40" height="40" rx="12" fill="#f86627"/><path d="M9 28L17 12Q20 7 23 12L31 28L20 21Z" stroke="white" stroke-linejoin="round" stroke-width="3" fill="none"/></svg>RunAtlas</a><a href="contact.ko.html">문의하기</a></header>
+<main><nav class="languages" aria-label="언어"><a href="privacy.html" lang="ja" hreflang="ja">日本語</a><a href="privacy.en.html" lang="en" hreflang="en">English</a><a href="privacy.ko.html" lang="ko" hreflang="ko" aria-current="page">한국어</a></nav>
+<div class="intro"><small>RUNATLAS　/　1.0.0</small><h1>개인정보 처리방침</h1><p>Masatoshi Kojima가 제공하는 RunAtlas 1.0.0의 데이터 처리 방식을 설명합니다. 별도의 RunAtlas 계정은 필요하지 않습니다. 광고를 표시하거나 다른 앱과 웹사이트에 걸쳐 사용자를 추적하거나 건강 데이터를 판매하지 않습니다.</p></div>
+<section><h2>운동 및 위치 정보</h2><p>실외 달리기 중에는 GPS로 거리와 이동 경로를 기록합니다. 길 안내를 위해 화면이 꺼져도 측정을 계속하며 달리기를 종료하면 측정을 멈춥니다. 동작 센서와 고도계는 걸음 수와 고도 측정, 보폭 학습, 실내 거리 추정, 실외 자동 일시 정지 및 재개에 사용합니다. 위치 접근을 허용하지 않아도 지도에서 출발점을 선택할 수 있습니다.</p><p>일지에는 날짜와 시간, 경로, 랩, 고도, 걸음 수, 소모 칼로리, 심박수, 날씨, 코스 평가 등을 저장합니다. 키와 체중은 선택 사항이며 거리와 칼로리 추정에 사용합니다.</p></section>
+<section><h2>기기 간 전송</h2><p>페어링된 Apple Watch와 iPhone은 코스, 일지, 신체 정보, 측정 중 위치와 조작 정보를 주고받습니다. iPhone에서 시작하면 구간별 시간과 거리를 Watch에 보내 Watch의 걸음 수와 대조하여 보폭을 학습합니다. 학습 결과는 기기별로 보관합니다.</p><p>건강 앱 접근 권한에 따라 운동과 경로를 저장하고 심박수, 걸음 수, 칼로리 등을 읽습니다. 일지 동기화를 켜면 Apple 건강 앱을 통해 사용자의 기기 간에 RunAtlas 기록을 공유합니다.</p></section>
+<section><h2>오프라인 달리기 로그</h2><p>Apple Watch에서 오프라인으로 달리면 배터리 잔량, GPS 추정 정확도, 네트워크 연결 가능 여부, 화면 상태, 음성 재생 및 경로 안내 결과를 일지와 함께 저장하고 페어링된 iPhone에 동기화합니다. 음성을 녹음하지 않습니다. 로그는 일지 수동 백업에도 포함됩니다.</p><p>iPhone에서 로그 공유를 선택하면 좌표, 코스 이름 및 심박수를 제외한 요약과 시간순 로그를 공유할 수 있습니다.</p></section>
+<section><h2>코스 동기화 및 공유</h2><p>iCloud 코스 동기화를 켜면 이름, 경유지, 경로, 안내, 주변 정보 및 저장 지도를 사용자의 비공개 CloudKit 데이터베이스에 동기화합니다. 일지로 만든 코스에는 실제로 달린 장소가 포함됩니다. 원래 일지 ID, 심박수, 신체 정보는 코스에 포함되지 않습니다. 코스 파일을 공유하기 전에 출발점이나 집 위치가 드러나지 않는지 확인하세요.</p></section>
+<section><h2>외부 서비스와의 통신</h2><p>Apple 지도 표시 및 주변 검색 시 지도 범위, 검색 내용, 경우에 따라 현재 위치를 Apple에 보냅니다. 계획한 코스의 고도를 조회할 때는 해당 지도 타일 범위를 일본 국토지리원 또는 Mapzen Terrain Tiles 제공처인 AWS에 보냅니다. 날씨 기록을 켜면 실외 달리기 출발 위치를 Apple 날씨에 보냅니다. 날씨 기록과 코스 동기화는 기본적으로 꺼져 있으며 기존 기기에서는 이전 설정을 유지합니다.</p><p>도보 경로는 기기에서 계산하며 외부 경로 검색 서비스에 경유지를 전송하지 않습니다. 오프라인 달리기를 준비할 때는 주변 지도 타일 번호를 <a href="https://openfreemap.org/tos/">OpenFreeMap</a>에 보냅니다. 코스 생성, 경로 재탐색 및 오프라인 달리기 준비 시 필요에 따라 AWS에서 해당 범위의 <a href="https://docs.overturemaps.org/guides/transportation/">Overture Maps 교통 데이터</a>를 받습니다. 달리기 중 오프라인 재탐색은 Watch에서 처리합니다.</p><p>서비스 제공업체는 IP 주소 등 연결 정보를 받으며 대상 지역을 추측할 수 있습니다. 저장 지도로 이동 경로를 보정하는 작업은 기기에서 처리합니다. <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 처리방침</a>도 확인하세요.</p></section>
+<section><h2>저장 및 삭제</h2><p>일지와 신체 정보 저장 공간은 운영체제 자동 백업에서 제외하도록 설정합니다. 수동으로 내보낸 일지에는 GPS 및 심박수 등이 포함되며 사용자가 지정한 암호로 암호화합니다. 클라우드에 저장하면 해당 업체가 파일을 처리합니다. 이전 버전의 암호화되지 않은 파일은 자동으로 보호되지 않습니다.</p><p>일지는 기록 상세 화면에서, 코스는 코스 메뉴에서 삭제할 수 있습니다. 일지를 삭제해도 다른 기기, 건강 앱, 내보낸 파일의 기록은 남습니다. 필요에 따라 각각 삭제하세요. 코스 삭제는 동기화된 기기에도 반영합니다. 삭제한 코스가 다시 나타나지 않도록 삭제된 ID와 갱신 정보를 보관합니다. 동기화를 꺼도 기존 사본은 남습니다.</p><p>신체 정보는 입력 칸을 비우고 저장해 지울 수 있으며 보폭 학습은 초기화할 수 있습니다. 권한은 운영체제 설정에서 변경하세요. 화면 표시용 캐시를 포함한 기기 내 데이터를 지우려면 각 기기에서 앱을 삭제하세요.</p></section>
+<section><h2>지도 데이터 내보내기</h2><p>저장 위치는 사용자가 선택합니다. 지도 범위로 활동 지역이 드러날 수 있습니다. 클라우드에 저장하거나 공유할 때 접근할 수 있는 사람을 확인하세요.</p></section>
+<section><h2>문의 및 변경 안내</h2><p>사이트는 GitHub Pages를 통해 제공하며 문의는 Google 설문지로 받습니다. 문의 내용과 선택 입력한 회신 주소는 조사, 답변 및 본인 확인에 필요한 동안만 보관하고 불필요해지면 삭제합니다. 서비스 제공업체가 접속 정보를 처리할 수 있습니다. <a href="https://policies.google.com/privacy?hl=ko">Google</a>과 <a href="https://docs.github.com/ko/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>의 개인정보 처리방침을 확인하세요.</p><p>열람, 정정 및 삭제를 원하시면 <a href="contact.ko.html">문의하기</a>를 이용하세요. 중요한 변경 사항은 이 페이지 또는 앱에서 안내합니다.</p></section></main>
+<footer><nav aria-label="지원"><a href="index.ko.html">사용 방법</a><a href="privacy.ko.html">개인정보 처리방침</a><a href="terms.ko.html">이용 약관</a><a href="maps.ko.html">지도 출처 및 데이터</a><a href="contact.ko.html">문의하기</a></nav><small>RunAtlas　·　Masatoshi Kojima</small></footer>
+</body></html>
